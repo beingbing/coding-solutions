@@ -32,7 +32,7 @@ Explanation: No pair is possible as only one element is present in arr[]
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T15:27:25.856Z  
+**Submitted:** 2026-11-30T15:33:29.404Z  
 
 ```java
 import java.util.HashSet;
